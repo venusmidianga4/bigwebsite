@@ -1,0 +1,126 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0d0d0d;
+    font-family: Georgia, serif;
+    overflow: auto;
+}
+
+/* GIANT PAGE */
+#world {
+    position: relative;
+    min-width: 3000px;
+    min-height: 3000px;
+    background-color: #111;
+}
+
+/* Title */
+.main-title {
+    font-size: 70px;
+    font-style: italic;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    margin-top: 200px;
+}
+
+/* Notes scattered around */
+.note {
+    position: absolute;
+    width: 300px;
+    padding: 20px;
+    border: 2px solid white;
+    background-color: #1c1c1c;
+    color: white;
+    font-size: 22px;
+}
+
+/* Individual placements */
+.one {
+    top: 600px;
+    left: 300px;
+}
+
+.two {
+    top: 1300px;
+    left: 1800px;
+    transform: rotate(-8deg);
+}
+
+.three {
+    top: 2200px;
+    left: 900px;
+    transform: rotate(5deg);
+}
+
+/* Span styling */
+.underline {
+    text-decoration: underline;
+    font-weight: bold;
+    color: #ff4d4d;
+}
+
+/* Floating memory image */
+.memory {
+    position: absolute;
+    top: 1000px;
+    left: 1000px;
+    width: 500px;
+    height: auto;
+    border: 6px solid white;
+    opacity: 0.75;
+    z-index: 1;
+}
+
+/* Text layered above image */
+.loud {
+    position: absolute;
+    top: 1150px;
+    left: 1100px;
+    font-size: 40px;
+    font-weight: bold;
+    color: red;
+    z-index: 2;
+}
+
+/* Far bottom-right message */
+#far-corner {
+    position: absolute;
+    bottom: 150px;
+    right: 150px;
+    font-size: 24px;
+    color: yellow;
+}
+
+/* Whisper text */
+.whisper {
+    position: absolute;
+    top: 2600px;
+    left: 200px;
+    font-size: 16px;
+    font-style: italic;
+    color: white;
+    opacity: 0.2;
+}
+
+/* Tiny directional hint */
+.tiny {
+    position: absolute;
+    top: 1500px;
+    left: 50px;
+    font-size: 14px;
+    color: gray;
+}
+
+/* Final treasure */
+.bottom-secret {
+    position: absolute;
+    top: 2800px;
+    left: 2500px;
+    background-color: gold;
+    color: black;
+    padding: 25px;
+    font-weight: bold;
+    border: 5px dashed black;
+    font-size: 20px;
+}
